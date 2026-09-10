@@ -1,0 +1,31 @@
+User-agent: * 
+
+Disallow: /admin/ 
+
+Disallow: /dashboard/ 
+
+Disallow: /login/ 
+
+Disallow: /register/ 
+
+Disallow: /booking/ 
+
+Disallow: /checkout/ 
+
+Disallow: /cart/ 
+
+Disallow: /api/ 
+
+Disallow: /cgi-bin/ 
+
+Disallow: /tmp/ 
+
+  
+
+Allow: / 
+
+  
+
+Sitemap: https://doc-transport.webflow.io/sitemap.xml 
+
+ 

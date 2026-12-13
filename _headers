@@ -1,0 +1,3 @@
+# Keep the temporary Cloudflare address (*.pages.dev) out of Google. The real domain is not affected.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
